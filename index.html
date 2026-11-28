@@ -16,6 +16,7 @@ select{display:block;width:100%;max-width:440px;margin:0 auto 16px;padding:14px;
 .buttons{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:11px}
 a.btn{display:block;text-align:center;text-decoration:none;color:white;background:linear-gradient(135deg,#1679d1,#1456a8);border:1px solid #398fe0;border-radius:10px;padding:14px 10px;font-weight:700;font-size:15px}
 a.btn.secondary{background:#202c3e;border-color:#3b4a60}a.btn.accent{background:linear-gradient(135deg,#087e83,#075b70);border-color:#1aaab2}
+a.btn.gold{background:linear-gradient(135deg,#d6a51b,#9b7100);border-color:#f0c84b;color:#fff}
 .note{color:var(--muted);font-size:13px;line-height:1.8;text-align:center;margin:16px 4px 0}
 footer{text-align:center;color:#8794a7;font-size:13px;padding:18px 0}
 @media(max-width:480px){.buttons{grid-template-columns:1fr}.panel{padding:14px}}
@@ -33,6 +34,7 @@ footer{text-align:center;color:#8794a7;font-size:13px;padding:18px 0}
 <option>9.00</option><option>11.00</option><option>14.02</option>
 </select>
 <div class="buttons">
+<a class="btn gold" href="https://gamerhack.github.io/g2all/index.html" target="_blank" rel="noopener">GoldHEN Multi FW</a>
 <a class="btn" href="https://gamerhack.github.io/672goldhen/index.html" target="_blank" rel="noopener">6.72 FW GoldHEN</a>
 <a class="btn" href="https://gamerhack.github.io/672/index.html" target="_blank" rel="noopener">6.72 FW v3.0</a>
 <a class="btn" href="https://gamerhack.github.io/702/index.html" target="_blank" rel="noopener">7.02 FW v1.4</a>
@@ -42,22 +44,17 @@ footer{text-align:center;color:#8794a7;font-size:13px;padding:18px 0}
 <a class="btn" href="https://gamerhack.github.io/900v3/index.html" target="_blank" rel="noopener">9.00 FW v3.0 | Auto</a>
 <a class="btn secondary" href="https://github.com/GoldHEN/GoldHEN" target="_blank" rel="noopener">GoldHEN Project</a>
 </div>
-<p class="note">اختر إصدار النظام المطابق تمامًا لجهازك. هذه الأزرار تفتح صفحات خارجية مرجعية وليست ملفات مستضافة على موقعنا.</p>
+<p class="note">زر GoldHEN Multi FW يفتح صفحة GamerHack الخارجية، والتي توضح دعم إصدارات 5.05 و7.00 إلى 14.00. تحقق من توافق جهازك قبل الاستخدام.</p>
 </section>
 <section class="panel"><h2>PS4 Firmware 14.02</h2>
 <div class="buttons">
 <a class="btn accent" href="https://github.com/GoldHEN/GoldHEN" target="_blank" rel="noopener">GoldHEN – تحقق من التوافق</a>
 <a class="btn secondary" href="https://github.com/" target="_blank" rel="noopener">مصادر المطورين</a>
 </div>
-<p class="note">قسم 14.02 مضاف، لكن لا يوجد زر Exploit مباشر هنا قبل التحقق من وجود Host وPayload موثوقين ومتوافقين مع هذا الإصدار. لا تحدّث جهازك قبل التأكد من التوافق.</p>
+<p class="note">لا يوجد هنا زر تشغيل Exploit مباشر لإصدار 14.02 قبل التحقق من وجود Host وPayload موثوقين ومتوافقين. لا تحدّث جهازك قبل التأكد من التوافق.</p>
 </section>
 <section class="panel"><h2>PS5 Tools</h2><div class="buttons">
 <a class="btn" href="https://ps5jb-umtx2.netlify.app/" target="_blank" rel="noopener">PS5 UMTX2</a>
 </div></section>
 <footer>Omar Khorshed · Omar Urgent Soft</footer>
-</main>
-<script>
-document.getElementById('firmware').addEventListener('change',function(){
- if(this.value==='14.02') document.querySelectorAll('.panel')[1].scrollIntoView({behavior:'smooth',block:'center'});
-});
-</script></body></html>
+</main></body></html>
