@@ -1,0 +1,1 @@
+افتح مستودع Omarurgentsoft، واستبدل ملف goldhen.html فقط بهذا الملف. لا تستبدل index.html ولا تحذف أي ملفات أخرى. تم تغيير رابط زر GoldHEN ومصدر الإطار من GamerHack الأصلي إلى نسخة Omar Urgent Soft المنشورة.
